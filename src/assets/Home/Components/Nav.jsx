@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { LuSearch } from "react-icons/lu";
 import { IoLocationSharp } from "react-icons/io5";
 import { FcSmartphoneTablet } from "react-icons/fc";
@@ -21,6 +22,7 @@ const Nav = () => {
               <p className="m-auto mx-3 text-lg p-3 cursor-pointer">
                 Add restaurant
               </p>
+              <Link to="/dashboard" className="m-auto mx-3 text-lg p-3 cursor-pointer">Explore</Link>
               <p className="m-auto mx-3 text-lg p-3 cursor-pointer">Log in</p>
               <p className="m-auto mx-3 text-lg p-3 cursor-pointer">Sign up</p>
             </div>

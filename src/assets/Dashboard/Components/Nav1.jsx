@@ -1,13 +1,14 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { IoLocationSharp } from "react-icons/io5";
 import { LuSearch } from "react-icons/lu";
 
 const Nav1 = () => {
   return (
     <div className="flex justify-evenly h-16 w-full">
-      <div className="flex items-center w-fit lg:mr-4 my-auto">
+      <Link to="/" className="flex items-center w-fit lg:mr-4 my-auto">
         <img src="src/pics/blacklogo.png" alt="zometoLogo" className="w-28" />
-      </div>
+      </Link>
       <div className="pr-12 my-auto mx-0 w-4/6">
       <div className="grid mx-auto gap-0 grid-cols-3 my-1 w-full drop-shadow-md border rounded-lg">
         <div className="  h-12 rounded-l-lg bg-white">
